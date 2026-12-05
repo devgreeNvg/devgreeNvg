@@ -32,7 +32,6 @@ I'm a developer who builds modern, responsive websites and web applications, and
       <img src="https://skillicons.dev/icons?i=js,ts,java,c,cpp,php,lua,rust&perline=8" alt="languages" height="48" />
       <br>
       <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/Pawn_logo.png" alt="Pawn" height="48" />
-      <img src="https://img.shields.io/badge/Slint-2379F4?style=flat&logo=slint&logoColor=white" alt="Slint" />
     </td>
     <td align="center" width="50%" valign="top">
       <h3>🌐 Web & Frameworks</h3>
