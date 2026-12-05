@@ -1,3 +1,4 @@
+```html
 <div align="center">
   <img height="170" src="https://media.tenor.com/krJ67JRmagkAAAAi/alien-gambit-chek.gif" alt="banner" />
 
@@ -19,7 +20,7 @@
 
 ## 🍃 About Me
 
-I'm a developer who builds modern, responsive websites and web applications, and I specialize in the SA-MP ecosystem, where I design custom textdraw interfaces, develop includes, and create gamemode systems from scratch. I focus on clean, maintainable code and polished user experiences, delivering reliable solutions from concept to final implementation.
+I'm a developer who builds modern, responsive websites and web applications, and I specialize in the SA-MP ecosystem, where I design custom textdraw interfaces, develop includes, and create gamemode systems from scratch. I also work with Rust and Slint, exploring native application development and modern UI technologies. I focus on clean, maintainable code and polished user experiences, delivering reliable solutions from concept to final implementation.
 
 ---
 
@@ -29,8 +30,9 @@ I'm a developer who builds modern, responsive websites and web applications, and
   <tr>
     <td align="center" width="50%" valign="top">
       <h3>💬 Languages</h3>
-      <img src="https://skillicons.dev/icons?i=js,ts,java,c,cpp,php,lua&perline=7" alt="languages" height="48" />
+      <img src="https://skillicons.dev/icons?i=js,ts,java,c,cpp,php,lua,rust&perline=8" alt="languages" height="48" />
       <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/Pawn_logo.png" alt="Pawn" height="48" />
+      <img src="https://img.shields.io/badge/Slint-2379F4?style=flat&logo=slint&logoColor=white" alt="Slint" height="28" />
     </td>
     <td align="center" width="50%" valign="top">
       <h3>🌐 Web & Frameworks</h3>
@@ -78,3 +80,4 @@ I currently have no active projects. New work will be published here soon. 🚧
   <br><br>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=devgreeNvg.devgreeNvg&" alt="visitors" />
 </div>
+```
